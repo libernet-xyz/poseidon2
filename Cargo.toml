@@ -1,6 +1,6 @@
 [package]
 name = "starkom-poseidon2"
-version = "7.1.3"
+version = "7.1.4"
 description = "Starkom's implementation of the Poseidon2 algebraic hash."
 license = "Apache-2.0"
 repository = "https://github.com/libernet-xyz/poseidon2.git"
@@ -14,13 +14,13 @@ all-features = true
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 primitive-types = "0.14.0"
 sha3 = { version = "0.12.0", optional = true }
-starkom-bluesky = { version = "4.0.1", optional = true }
-starkom-ff = "5.0.2"
-starkom-goldilocks = { version = "4.0.0", optional = true }
-starkom-schraderbrau = { version = "2.0.0", optional = true }
+starkom-bluesky = { version = "4.0.2", optional = true }
+starkom-ff = "5.0.4"
+starkom-goldilocks = { version = "4.0.1", optional = true }
+starkom-schraderbrau = { version = "2.0.1", optional = true }
 
 [features]
 default = []
